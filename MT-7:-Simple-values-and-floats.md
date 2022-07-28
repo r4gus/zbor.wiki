@@ -1,0 +1,1 @@
+details regarding simple values
